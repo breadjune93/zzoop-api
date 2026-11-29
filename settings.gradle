@@ -1,0 +1,7 @@
+// JDK 21 toolchain 이 로컬에 없으면 Gradle 이 자동으로 내려받도록 한다.
+// (Gradle 자체를 실행할 JDK 17+ 는 JAVA_HOME 으로 별도 지정 필요)
+plugins {
+	id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+rootProject.name = 'zzoop-api'
